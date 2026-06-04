@@ -1,0 +1,14 @@
+# SAM / CloudFormation
+.aws-sam/
+packaged.yaml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node / Vite
+webui/node_modules/
+webui/dist/
+webui/.env.local
+webui/tsconfig*.tsbuildinfo
